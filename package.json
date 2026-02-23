@@ -1,0 +1,37 @@
+{
+  "name": "cc-resilient",
+  "version": "0.1.0",
+  "description": "Network-resilient wrapper for Claude Code CLI",
+  "keywords": ["claude", "claude-code", "resilient", "network", "wrapper", "cli"],
+  "license": "MIT",
+  "author": "SaravananJaichandar",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/SaravananJaichandar/cc-resilient"
+  },
+  "type": "module",
+  "main": "dist/src/index.js",
+  "bin": {
+    "cc-resilient": "dist/src/index.js"
+  },
+  "files": [
+    "dist/src/"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "test": "node --test 'dist/test/**/*.test.js'",
+    "prepublishOnly": "npm run build",
+    "lint": "tsc --noEmit"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "commander": "^14.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}
